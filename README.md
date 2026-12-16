@@ -12,6 +12,20 @@ The script reads every input from the **Assumptions** tab of the Excel workbook.
 - **Sustainable income:** for every path, it solves for the level income that would run the pots down to exactly £0 at age 100. The spread of those incomes gives the probability that any chosen income lasts to 100.
 - **Model check:** the Assumptions-tab returns are treated as *expected* returns, so the average across all paths should match the Excel answer. The median comes out lower because of volatility drag, and the report explains why.
 
+## Results
+
+**Range of outcomes when taking the Excel income from 65 (with State Pension from 68)**
+
+![Fan chart of remaining pot by age](mc_fan_chart.png)
+
+The median path (dark blue) runs out before 90, while the Excel average-return path (orange) lasts to 100. This is volatility drag: the average is pulled up by a few very good paths, so the typical outcome sits below it.
+
+**Chance each income level lasts to age 100**
+
+![Probability of income lasting to 100](mc_success_curve.png)
+
+Retiring at 67 instead of 65, and counting the State Pension, both move the curve to the right. The dotted lines mark the Pensions UK *Moderate* and *Comfortable* retirement standards.
+
 ## Files
 
 | File | Purpose |
